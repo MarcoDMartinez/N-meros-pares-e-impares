@@ -7,6 +7,8 @@ public class modulo {
         int numero;
         Scanner scanner = new Scanner(System.in);
 
+        System.out.println("Bienvenido al sistema de verificación de números.");
+
         System.out.println("Escribe el número a verificar: ");
 
         numero = scanner.nextInt();
@@ -19,6 +21,8 @@ public class modulo {
         } else {
             System.out.println("Es un número impar.");
         }
+
+        System.out.println("Reinicia el programa para volver a usar.");
     }
     
 }
